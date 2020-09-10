@@ -1,6 +1,6 @@
 To install the kernel, run the following in a PowerShell window, which will also set-up a task to check for updated kernels and download them automatically when you login. The script only needs to be run once, so you don't need to save it to a file. Any new users added to the system after this is configured will also get their WSL2 instances set-up to use the custom kernel without requiring them to set up their own scheduled tasks.
 
-Save the file below into a file named something like `install-kernel.ps1` and then run it with `powershell.exe -executionpolicy bypass install-kernel.ps1`
+You can also save the file below into a file named something like `install-kernel.ps1` and then run it with `powershell.exe -executionpolicy bypass install-kernel.ps1`
 
 ```powershell
 Start-Process -Verb RunAs -FilePath powershell.exe -ArgumentList {
